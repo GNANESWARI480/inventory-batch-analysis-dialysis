@@ -1,0 +1,9 @@
+Batch_ID,Date,Product_Type,pH,Temperature,Water_Purity,Raw_Material_Ratio,Production_Quantity,Inventory_Level,Inventory_Status
+BATCH_001,2024-05-01,Powder,7.2,25.0,High,0.85,120,500,Normal
+BATCH_002,2024-05-02,Liquid,7.0,26.0,Medium,0.88,150,430,Normal
+BATCH_003,2024-05-03,Powder,6.8,24.0,High,0.82,100,390,Normal
+BATCH_004,2024-05-04,Liquid,7.5,27.0,Low,0.9,180,210,Normal
+BATCH_005,2024-05-05,Powder,7.128571428571428,28.0,Medium,0.8,130,180,Low
+BATCH_006,2024-05-06,Liquid,7.128571428571428,26.0,High,0.92,200,140,Low
+BATCH_007,2024-05-07,Powder,7.128571428571428,22.0,Low,0.78,90,120,Low
+BATCH_008,2024-05-08,Liquid,7.1,25.0,High,0.86,160,300,Normal
